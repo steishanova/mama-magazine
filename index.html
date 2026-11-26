@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3efe5"><title>МАМА · La dolce vita</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><span class="brand">МАМА <i>· La dolce vita</i></span><span class="hint">СЕМЕЙНЫЙ ВЫПУСК · CON AMORE</span></header>
+<main class="stage" id="stage">
+  <div class="book-shell" id="bookShell">
+    <div class="book" id="book" aria-label="Интерактивный журнал">
+      <div class="spread" id="spread" aria-live="polite">
+        <div class="page left-page"><img id="leftPage" alt="Левая страница журнала"><span class="page-shadow"></span></div>
+        <div class="page right-page"><img id="rightPage" alt="Правая страница журнала"><span class="page-shadow"></span></div>
+        <div class="flip-leaf" id="flipLeaf"><div class="leaf-front"><img id="flipFront" alt=""></div><div class="leaf-back"><img id="flipBack" alt=""></div></div>
+      </div>
+      <button class="closed-cover" id="closedCover" aria-label="Открыть журнал"><img src="images/cover.svg" alt="Обложка журнала МАМА — La dolce vita"><span class="cover-open-label">НАЖМИТЕ, ЧТОБЫ ОТКРЫТЬ</span></button>
+    </div>
+  </div>
+  <div class="control-row">
+    <button class="control" id="back" aria-label="Назад">←</button>
+    <div class="status"><span id="stateTitle">ОБЛОЖКА</span><small id="stateDetail">НАЖМИТЕ НА ОБЛОЖКУ</small></div>
+    <button class="control" id="forward" aria-label="Вперёд">→</button>
+  </div>
+  <div class="progress" id="progress" aria-label="Прогресс чтения"></div>
+  <p class="keyboard-hint">Листайте стрелками ← → или нажимайте на края страниц</p>
+</main>
+<footer class="bottom"><span>МАМА · ИСТОРИЯ В ДОРОГЕ</span><span>С ЛЮБОВЬЮ — ОТ НАС ТРОИХ</span></footer>
+<script src="script.js"></script></body></html>
